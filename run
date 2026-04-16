@@ -1,0 +1,18 @@
+#!/bin/csh -f
+set py_scripts = "./main.py"
+$py_scripts \
+    --csv  "./TEMP/test_short2.csv"\
+    #--csv       "./TEMP/test.csv"\
+    --vec_out   "./TEMP/out.vec"\
+    --ui        "700p"\
+    --ui_n      9\
+    --nshift    0\
+    --ct_pat    "111100001"\
+    --ct_n      10\
+    --period_ns 5.5 \
+    --lsb_first \
+    --progress_mon \
+    --debug     \
+    --file_serial_data   "./TEMP/serial_data.txt"\
+    --file_parallel_data "./TEMP/parallel_data.txt"\
+
